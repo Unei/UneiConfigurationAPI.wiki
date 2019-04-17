@@ -27,11 +27,11 @@ If you're using Gradle, you need to add these lines to your build script.
 
 ```gradle
 repositories {
-    mavenCentral()
+    maven { url 'http://unei.gitlab.io/maven' }
 }
 
 dependencies {
-    compile 'me.lucko.luckperms:luckperms-api:4.4'
+    compile 'me.unei:uneiconfiguration-api:1.2'
 }
 ```
 > Note: `compile` can be optionally replaced by either `api` or `implementation` on newer Gradle versions to distinguish whether dependant projects should transitively pick up the LuckPerms API dependency.
