@@ -41,4 +41,4 @@ dependencies {
 If you want to manually add the API dependency to your classpath, you can obtain the jar by:
 
 1. Navigating to [`http://unei.gitlab.io/`](http://unei.gitlab.io/)
-2. Selecting and downloading the version you wish to use (titled `UneiConfigurationAPI-1.2.jar`)
+2. Selecting and downloading the version you wish to use (titled `UneiConfigurationAPI-x.x.jar`)
