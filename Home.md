@@ -50,7 +50,7 @@
 <p>You will now have access to our projects, but you will not have access to UneiConfiguration's API yet, so you will&nbsp;have to add the following code in the <em>&lt;dependencies&gt;</em> tag, often under the <em>&lt;repositories&gt;</em> tag. If you want to use a specific version, you should replace the version number "LATEST" with the one you want to use:</p>
 <pre>&lt;dependency&gt;
   &lt;groupId&gt;me.unei&lt;/groupId&gt;
-  &lt;artifactId&gt;UneiConfiguration&lt;/artifactId&gt;
+  &lt;artifactId&gt;uneiconfiguration-api&lt;/artifactId&gt;
   &lt;version&gt;LATEST&lt;/version&gt;
   &lt;!-- &lt;classifier&gt;jar-with-dependencies&lt;/classifier&gt; --&gt;
   &lt;scope&gt;provided&lt;/scope&gt;
