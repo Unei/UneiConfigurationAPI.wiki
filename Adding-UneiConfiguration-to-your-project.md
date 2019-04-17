@@ -35,3 +35,10 @@ dependencies {
 }
 ```
 > Note: `compile` can be optionally replaced by either `api` or `implementation` on newer Gradle versions to distinguish whether dependant projects should transitively pick up the UneiConfiguration API dependency.
+
+
+## Manual
+If you want to manually add the API dependency to your classpath, you can obtain the jar by:
+
+1. Navigating to [`http://unei.gitlab.io/`](http://unei.gitlab.io/)
+2. Selecting and downloading the version you wish to use (titled `UneiConfigurationAPI-1.2.jar`)
