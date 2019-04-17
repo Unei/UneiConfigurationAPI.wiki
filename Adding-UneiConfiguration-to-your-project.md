@@ -34,4 +34,4 @@ dependencies {
     compile 'me.unei:uneiconfiguration-api:1.2'
 }
 ```
-> Note: `compile` can be optionally replaced by either `api` or `implementation` on newer Gradle versions to distinguish whether dependant projects should transitively pick up the LuckPerms API dependency.
+> Note: `compile` can be optionally replaced by either `api` or `implementation` on newer Gradle versions to distinguish whether dependant projects should transitively pick up the UneiConfiguration API dependency.
