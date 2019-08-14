@@ -15,7 +15,7 @@ If you're using Maven, simply add this to the `dependencies` section of your POM
     <dependency>
         <groupId>me.unei</groupId>
         <artifactId>uneiconfiguration-api</artifactId>
-        <version>1.2</version>
+        <version>1.4</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -31,7 +31,7 @@ repositories {
 }
 
 dependencies {
-    compile 'me.unei:uneiconfiguration-api:1.2'
+    compile 'me.unei:uneiconfiguration-api:1.4'
 }
 ```
 > Note: `compile` can be optionally replaced by either `api` or `implementation` on newer Gradle versions to distinguish whether dependant projects should transitively pick up the UneiConfiguration API dependency.
