@@ -7,7 +7,7 @@ If you're using Maven, simply add this to the `dependencies` section of your POM
     <repository>
         <id>unei-repo</id>
         <name>Unei</name>
-        <url>http://unei.gitlab.io/maven</url>
+        <url>http://unei.github.io/maven</url>
     </repository>
 </repositories>
 
@@ -27,7 +27,7 @@ If you're using Gradle, you need to add these lines to your build script.
 
 ```gradle
 repositories {
-    maven { url 'http://unei.gitlab.io/maven' }
+    maven { url 'http://unei.github.io/maven' }
 }
 
 dependencies {
@@ -40,5 +40,5 @@ dependencies {
 ## Manual
 If you want to manually add the API dependency to your classpath, you can obtain the jar by:
 
-1. Navigating to [`http://unei.gitlab.io/`](http://unei.gitlab.io/)
+1. Navigating to [`http://unei.github.io/`](http://unei.github.io/)
 2. Selecting and downloading the version you wish to use (titled `UneiConfigurationAPI-x.x.jar`)
