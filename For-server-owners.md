@@ -1,6 +1,6 @@
 ## Relations to the game ?
 
-Actually, UneiConfiguration has a built-in support for CraftBukkit/Spigot/Sponge/BungeeCord but it not intended to be used directly by server owners.
+Actually, UneiConfiguration has a built-in support for CraftBukkit/Spigot/Sponge/BungeeCord but it is not intended to be used directly by server owners.
 
 ### Then why should anyone use it on a server ?
 
