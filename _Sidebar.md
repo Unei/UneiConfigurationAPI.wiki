@@ -1,7 +1,7 @@
 ## Contents
 
 * [**Home**](https://github.com/Unei/UneiConfigurationAPI/wiki)
-* [**Types of Configurations**](https://github.com/Unei/UneiConfigurationAPI/wiki/How-Configuration-Works)
+* [**Flat or Not ?**](https://github.com/Unei/UneiConfigurationAPI/wiki/How-Configuration-Works)
 
 ### Developers
 * [**Adding to your project**](https://github.com/Unei/UneiConfigurationAPI/wiki/Adding-UneiConfiguration-to-your-project)
