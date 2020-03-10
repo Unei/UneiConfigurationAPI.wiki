@@ -2,9 +2,9 @@
 
 * [**Home**](https://github.com/Unei/UneiConfigurationAPI/wiki)
 * [**Server owner ?**](https://github.com/Unei/UneiConfigurationAPI/wiki/For-server-owners)
-* [**What is 'Flat' ?**](https://github.com/Unei/UneiConfigurationAPI/wiki/How-Configuration-Works)
 
 ### Developers
+* [**What is 'Flat' ?**](https://github.com/Unei/UneiConfigurationAPI/wiki/How-Configuration-Works)
 * [**Adding to your project**](https://github.com/Unei/UneiConfigurationAPI/wiki/Adding-UneiConfiguration-to-your-project)
   * [Maven](https://github.com/Unei/UneiConfigurationAPI/wiki/Adding-UneiConfiguration-to-your-project#Maven)
   * [Gradle](https://github.com/Unei/UneiConfigurationAPI/wiki/Adding-UneiConfiguration-to-your-project#Gradle)
