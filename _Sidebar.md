@@ -16,5 +16,6 @@
   * [Save](https://github.com/Unei/UneiConfigurationAPI/wiki/Making-use-of-the-API#saving-the-file)
   * [Read values](https://github.com/Unei/UneiConfigurationAPI/wiki/Making-use-of-the-API#getting-some-values)
   * [Write values](https://github.com/Unei/UneiConfigurationAPI/wiki/Making-use-of-the-API#setting-some-values)
+* [**More features**](https://github.com/Unei/UneiConfigurationAPI/wiki/More-features)
 * [**Javadoc**](http://unei.github.io/docs/UneiConfigurationAPI/)
 * [**Surefire report**](http://unei.github.io/tests/UneiConfiguration.html)
