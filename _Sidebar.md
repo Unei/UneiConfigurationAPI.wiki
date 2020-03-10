@@ -2,6 +2,7 @@
 
 * [**Home**](https://github.com/Unei/UneiConfigurationAPI/wiki)
 * [**Flat or Not ?**](https://github.com/Unei/UneiConfigurationAPI/wiki/How-Configuration-Works)
+* [**Server owner ?**](https://github.com/Unei/UneiConfigurationAPI/wiki/For-server-owners)
 
 ### Developers
 * [**Adding to your project**](https://github.com/Unei/UneiConfigurationAPI/wiki/Adding-UneiConfiguration-to-your-project)
